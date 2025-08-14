@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Screenshot Escape</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🎮 Screenshot Escape</h1>
+  
+  <div id="game-info">
+    <div id="score">Score: 0</div>
+    <div id="timer">Time: 0s</div>
+    <div id="level">Level: 1</div>
+  </div>
+
+  <div id="instructions">
+    <p>Use your mouse to move the blue circle. Avoid the red screenshot zone!</p>
+    <p>Press 'R' to restart | Press 'P' to pause</p>
+  </div>
+
+  <div id="game-area">
+    <div id="player"></div>
+    <div id="screenshot-zone"></div>
+    <div id="pause-overlay">⏸️ Paused</div>
+  </div>
+
+  <div id="controls">
+    <button id="restart-btn">🔄 Restart Game</button>
+    <button id="pause-btn">⏸️ Pause</button>
+  </div>
+
+  <p id="message"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
